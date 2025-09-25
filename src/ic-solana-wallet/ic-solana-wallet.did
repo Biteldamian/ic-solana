@@ -50,6 +50,8 @@ type UiTransactionEncoding = variant {
 };
 service : (InitArgs) -> {
   address : () -> (text);
+  create_battle_pot : (nat64) -> (text);
+  payout_battle : (nat64, principal, nat64) -> (Result);
   sendTransaction : (
       RpcServices,
       opt RpcConfig,
